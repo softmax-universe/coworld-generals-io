@@ -4,7 +4,7 @@ import
   silky/widgets as widgets,
   silky/contexts as silkyContexts,
   silky/internal/inputs as textInputs,
-  polyworld/viewers,
+  polyworld/[chrome, viewers],
   profiles as gameProfiles,
   common, controls, worlds, visions, bots, events, chats, themes, arrows,
   replays, transports, povs, players, brains, messages
@@ -297,10 +297,10 @@ proc layout(view: View) =
   let previousChatWidth = view.chatWidth()
   view.stacked = view.screen == GameScreen and
     view.window.size.x < 760 and view.window.size.x < view.window.size.y
-  view.sk.uiScale = min(
+  view.sk.uiScale = selectedUiScale(min(
     view.window.size.x.float32 / (if view.stacked: 520.0'f else: 1280.0'f),
     view.window.size.y.float32 / 900
-  )
+  ))
   view.size = view.window.size.vec2 / view.sk.uiScale
   if view.chatWidth() != previousChatWidth:
     view.chatDirty = true
