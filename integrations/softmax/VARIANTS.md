@@ -102,7 +102,7 @@ kept in `local-output/release-<version>/`.
 ### 0.7.7 — November 13, 2026 (UTC)
 
 - Released source `e95cb2e8a1ad02c153b09f749e62a283ab532ea3` from
-  [PR 40](https://app.graphite.dev/github/pr/softmax-universe/coworld-generals-io/40).
+  [PR 40](https://github.com/softmax-universe/coworld-generals-io/pull/40).
   The explicit 600-minute episode ceiling covers the unchanged full FFA rules
   and existing player budgets. It replaces the implicit 20-minute limit that
   timed out FFA rounds 4998–5000 and exhausted scheduler retries.
@@ -127,7 +127,7 @@ kept in `local-output/release-<version>/`.
 ### 0.7.6 — November 9, 2026 (UTC)
 
 - Released `eca6d498209b4f14bc391d6cc77b6e5e5443c0a4` from `main` after
-  [PR 37](https://app.graphite.dev/github/pr/softmax-universe/coworld-generals-io/37).
+  [PR 37](https://github.com/softmax-universe/coworld-generals-io/pull/37).
   Canonical Polyworld live play and replays support zoom, middle-button panning,
   and Fit. Scouted capitals/cities retain their icons and accept queued movement
   through fog; hidden owners/armies remain hidden. Mountains and unscouted obstacles block routes.
@@ -158,7 +158,7 @@ kept in `local-output/release-<version>/`.
 
 - Release source: `0640434e8b80b6ed6a609bbdb16f72b2252fa968`, including merged
   `46d3926cb8c686accb7ecb9c286f0d3c1e134ba6` and the capture-fixture repair in
-  [PR 34](https://app.graphite.dev/github/pr/softmax-universe/coworld-generals-io/34).
+  [PR 34](https://github.com/softmax-universe/coworld-generals-io/pull/34).
   Full-width unsigned 64-bit seeds now use SplitMix64 maps; BASIC has the merged
   memory/work budgets, and completed replays hold the winner screen before looping.
 - [Source CI](https://github.com/softmax-universe/coworld-generals-io/actions/runs/41948983959)
@@ -188,8 +188,8 @@ kept in `local-output/release-<version>/`.
 
 - Release inputs: source `f1ed54e935508839f29f30d8c33dcea923fb5276`, Coworld SDK 0.1.68,
   floating Polyworld `main` resolved to `872774b9f593e7f771b215f0d5c1dd65031f05e7`.
-  [PR 29](https://app.graphite.dev/github/pr/Metta-AI/coworld-generals-io/29) adds compact binary replays and
-  responsive viewing; [PR 31](https://app.graphite.dev/github/pr/Metta-AI/coworld-generals-io/31) unifies policies.
+  [PR 29](https://github.com/softmax-universe/coworld-generals-io/pull/29) adds compact binary replays and
+  responsive viewing; [PR 31](https://github.com/softmax-universe/coworld-generals-io/pull/31) unifies policies.
 - [Release workflow](https://github.com/Metta-AI/coworld-generals-io/actions/runs/41730488030) owns native AMD64
   certification, publication and hosted certification. Use its `generals-release` manifest and the
   [release verification record](https://softmax.nexus/activity/note%3A1c16c4ad-5110-4e3b-8287-1f502ab79098)
@@ -209,7 +209,7 @@ kept in `local-output/release-<version>/`.
 ### 0.7.3 — November 3, 2026 (UTC)
 
 - Released `59e5d87d03132a670f696ece51b62a764507ad98` from `main` after
-  [PR 27](https://app.graphite.dev/github/pr/Metta-AI/coworld-generals-io/27).
+  [PR 27](https://github.com/softmax-universe/coworld-generals-io/pull/27).
   BASIC Frontier evaluates at most 128 movable tiles per decision and preserves
   its scan cursor. Worker limits and policy-failure behavior remain unchanged.
 - [Release workflow](https://github.com/Metta-AI/coworld-generals-io/actions/runs/41705720872)
@@ -237,8 +237,8 @@ kept in `local-output/release-<version>/`.
 ### 0.7.2 — November 3, 2026 (UTC)
 
 - Released source `98eb024c47814c0c16dd3006387d0472ad9f9821` after
-  [PR 25](https://app.graphite.dev/github/pr/Metta-AI/coworld-generals-io/25) and the upstream refresh in
-  [PR 26](https://app.graphite.dev/github/pr/Metta-AI/coworld-generals-io/26).
+  [PR 25](https://github.com/softmax-universe/coworld-generals-io/pull/25) and the upstream refresh in
+  [PR 26](https://github.com/softmax-universe/coworld-generals-io/pull/26).
   Polyworld floating `main` resolved to `872774b9f593e7f771b215f0d5c1dd65031f05e7`.
   Later source changes on `main` are separate from this immutable release.
 - [Release workflow](https://github.com/Metta-AI/coworld-generals-io/actions/runs/41702523681) passed all nine
@@ -250,7 +250,7 @@ kept in `local-output/release-<version>/`.
 - Live matches enable `COWORLD_PLAYER_RATINGS=true`. Public leaderboard scores reach browser cards, socket
   observations, BASIC queries, and saved native replays. Launch snapshots are labeled separately from the
   replay viewer's current standings. Unrated players display —.
-- [Platform PR 30441](https://app.graphite.dev/github/pr/Metta-AI/metta/30441) deployed as
+- [Platform PR 30441](https://github.com/softmax-universe/softmax/pull/30441) deployed as
   `f52548967adf87ade8a7ee0cde34ebd430dd717c`. The API, dispatcher, and orchestrator were ready on that revision.
   The dispatcher and a real round worker used coordinator SHA-256
   `960120cf023534fc788c00eab6c61a6814fefe0c61e45a8f9b53a736d3c4166e`.
@@ -270,7 +270,7 @@ kept in `local-output/release-<version>/`.
 ### 0.7.1 — November 3, 2026 (UTC)
 
 - Released `94714fea76247bcb60779237952cac71d7793f11` from `main` after
-  [PR 23](https://app.graphite.dev/github/pr/Metta-AI/coworld-generals-io/23).
+  [PR 23](https://github.com/softmax-universe/coworld-generals-io/pull/23).
   The native replay reveals the winner/reason only at its end and hides them
   after rewind. The player column is 240 logical pixels; grid gaps are two pixels.
   Player and event text are larger.
@@ -280,7 +280,7 @@ kept in `local-output/release-<version>/`.
   under `main-0027dbc916f3`, job `15b6c25d-5df4-4d73-963d-54abb1cfd9a2`.
 - Current leaderboard skill display is implemented in the viewer, enabled through
   `COWORLD_REPLAY_PLAYER_RATINGS=true`. Actual values require the companion
-  [platform PR 30441](https://app.graphite.dev/github/pr/Metta-AI/metta/30441),
+  [platform PR 30441](https://github.com/softmax-universe/softmax/pull/30441),
   awaiting merge authorization at this release. Until deployment, seats show —.
   The platform uses the normal leaderboard's published score and player identities;
   local API/Postgres/storage proof covers policy seats, ranked humans and retries.
@@ -308,7 +308,7 @@ kept in `local-output/release-<version>/`.
 
 - Released `e9a22e69c79344fe0f72891e61eec7547fce7ff6` from `main` with
   Coworld SDK 0.1.68 after merging
-  [PR 21](https://app.graphite.dev/github/pr/Metta-AI/coworld-generals-io/21).
+  [PR 21](https://github.com/softmax-universe/coworld-generals-io/pull/21).
   Dispatch: `gh workflow run coworld-release.yml --ref main -f version=0.7.0`.
   [Release workflow](https://github.com/Metta-AI/coworld-generals-io/actions/runs/41560770570)
   passed all nine native AMD64 fixtures (90 checks) and all ten hosted checks.
@@ -369,7 +369,7 @@ Published artifact identities:
   container players, rules, Survival scoring, deadlines, and replays.
   Public readback matches the source README byte for byte.
 - The website mirror and Generals Docs link are tracked in
-  [Metta PR #30377](https://app.graphite.dev/github/pr/Metta-AI/metta/30377).
+  [Metta PR #30377](https://github.com/softmax-universe/softmax/pull/30377).
   They use the public docs area because community wiki routes are unavailable
   in the newer play experience.
 - The full local engine/integration/browser suite passed 223 tests, with four

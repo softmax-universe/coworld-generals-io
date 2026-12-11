@@ -8,7 +8,7 @@ Versioned validation sections below describe the release tested at that time.
 ## Paired platform rollout and FFA recovery
 
 Live skill snapshots require the platform changes in
-[Metta PR 30441](https://app.graphite.dev/github/pr/Metta-AI/metta/30441).
+[Metta PR 30441](https://github.com/softmax-universe/softmax/pull/30441).
 That rollout also fixes mixed-roster file faults losing seat attribution in the Kubernetes coordinator.
 A BASIC work-budget failure remains a policy fault; do not raise its budget to recover scheduling.
 
@@ -95,7 +95,7 @@ Record release-specific commands and outcomes here before publishing.
 - The Skill column preserves decimal and negative published MMR/Elo values.
   The manifest opts into public platform metadata with
   `COWORLD_REPLAY_PLAYER_RATINGS=true`. The companion
-  [platform PR](https://app.graphite.dev/github/pr/Metta-AI/metta/30441) matches
+  [platform PR](https://github.com/softmax-universe/softmax/pull/30441) matches
   exact seat identities and excludes private standings. Ratings are current
   public standings, not historical pre-match snapshots; unavailable seats show —.
 - Validation passed 42 core cases, four native system cases, the native live
@@ -141,7 +141,7 @@ Record release-specific commands and outcomes here before publishing.
   BASIC worker's existing address-space sandbox; that limit remains unchanged.
   Native release-runner certification is the AMD64 qualification path.
 
-See [PR 21](https://app.graphite.dev/github/pr/Metta-AI/coworld-generals-io/21)
+See [PR 21](https://github.com/softmax-universe/coworld-generals-io/pull/21)
 for exact commands, current CI and native viewer review media.
 
 ### 0.4.0 preparation — October 15, 2026

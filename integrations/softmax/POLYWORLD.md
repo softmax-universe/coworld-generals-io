@@ -190,5 +190,5 @@ results do not establish strength against league participants.
 
 Hosted live play also requires the platform proxy to serve `.html`, `.wasm`
 and `.data` assets. The related platform fix is
-[Softmax PR 31216](https://app.graphite.dev/github/pr/softmax-universe/softmax/31216).
+[Softmax PR 31216](https://github.com/softmax-universe/softmax/pull/31216).
 Pushing this repository does not deploy either the game or that platform fix.
